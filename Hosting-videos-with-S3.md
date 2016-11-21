@@ -21,7 +21,7 @@
 ``` 
 ![img](https://github.com/micklinISgood/Movie-Scene-Recommend/blob/master/front_end/set%20bucket%20privacy.png)
 
-### modify test.html and upload to S3 to get a test url
+### modify test.html locally and upload to your S3 to get a test url
 ```java
 $ wget https://raw.githubusercontent.com/micklinISgood/Movie-Scene-Recommend/master/front_end/test.html
 ```
