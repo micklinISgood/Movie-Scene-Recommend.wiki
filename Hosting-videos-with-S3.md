@@ -23,6 +23,6 @@
 
 ### modify test.html and upload to S3 to get a test url
 ```java
-http://sadmovie.s3-website-us-west-2.amazonaws.com/test.html
+$ wget https://raw.githubusercontent.com/micklinISgood/Movie-Scene-Recommend/master/front_end/test.html
 ```
 [modify src for each video](https://github.com/micklinISgood/Movie-Scene-Recommend/blob/master/front_end/test.html#L10) 
