@@ -1,4 +1,4 @@
-### Upload Videos to S3 and Enable hosting static website
+### Upload Videos to S3 and Enable static website hosting
 ![img](https://github.com/micklinISgood/Movie-Scene-Recommend/blob/master/front_end/host%20publicly.png)
 
 ### Add access permission to your bucket in properties tab
