@@ -19,6 +19,7 @@
 	]
 }
 ``` 
+![img](https://github.com/micklinISgood/Movie-Scene-Recommend/blob/master/front_end/edit_bucket_policy.png)
 ![img](https://github.com/micklinISgood/Movie-Scene-Recommend/blob/master/front_end/set%20bucket%20privacy.png)
 
 ### modify test.html locally and upload to your S3 to get a test url
