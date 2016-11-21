@@ -26,3 +26,5 @@
 $ wget https://raw.githubusercontent.com/micklinISgood/Movie-Scene-Recommend/master/front_end/test.html
 ```
 [modify src for each video](https://github.com/micklinISgood/Movie-Scene-Recommend/blob/master/front_end/test.html#L10) 
+
+[reference](http://www.sysmoth.com/streaming-videos-through-amazon-s3-cloudfront-and-html5/)
