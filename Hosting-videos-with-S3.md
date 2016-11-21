@@ -2,7 +2,7 @@
 ![img](https://github.com/micklinISgood/Movie-Scene-Recommend/blob/master/front_end/host%20publicly.png)
 
 ### Add access permission to your bucket in properties tab
-#### Replace your bucket name "Resource": "arn:aws:s3:::<yourBucketName>/*"
+#### Replace your bucket name "Resource": "arn:aws:s3:::<b>yourBucketName</b>/*"
 ```java
 {
 	"Version": "2008-10-17",
