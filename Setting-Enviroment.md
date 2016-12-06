@@ -13,7 +13,7 @@ sudo yum install python27-psycopg2.x86_64
 Create credentials file
 
 Create the file ~/.aws/credentials (Mac/Linux) or %USERPROFILE%\.aws\credentials (Windwos) as follows:
-```html
+```python
 [default]
 aws_access_key_id = AxxxA
 aws_secret_access_key = Zxxxr
