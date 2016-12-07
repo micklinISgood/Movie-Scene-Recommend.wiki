@@ -20,5 +20,5 @@ aws ec2 describe-instances --filters "Name=instance-id,Values=i-05d7ce4f44a2999d
 sudo yum install git
 sudo easy_install pip
 sudo ln -s /usr/local/bin/pip /usr/bin/pip
-sudo pip install sqlalchemy,flask
+sudo pip install sqlalchemy,flask,flask_socketio,eventlet
 ```
