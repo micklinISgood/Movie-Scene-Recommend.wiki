@@ -14,3 +14,11 @@ chmod 400 movieaws.pem
 ```
 aws ec2 describe-instances --filters "Name=instance-id,Values=i-05d7ce4f44a2999d9" --profile movie
 ```
+
+
+```java
+sudo yum install git
+sudo easy_install pip
+sudo ln -s /usr/local/bin/pip /usr/bin/pip
+sudo pip install sqlalchemy,flask
+```
