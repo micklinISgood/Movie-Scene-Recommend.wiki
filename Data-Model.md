@@ -49,3 +49,10 @@ device-type, os-type
 ```
 
 ####[Tool](http://jsonlint.com/)
+
+ |movie attr1 | movie attr2 | ...
+---|---|---|---
+sports | 
+psyco | 
+
+u [ v1*w1+ v2*w2+ ...]
