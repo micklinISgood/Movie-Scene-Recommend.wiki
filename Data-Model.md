@@ -9,6 +9,7 @@
 	"epoch": 1481127735559
 }
 ```
+device-type, os-type
 ```java
 {
 	"event": "click_video",
