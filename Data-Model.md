@@ -47,6 +47,7 @@ device-type, os-type
 	"taskid": "79b264b70747327853bfa3979013faca"
 }
 ```
+keyword, themes, genres
 
 ####[Tool](http://jsonlint.com/)
 
