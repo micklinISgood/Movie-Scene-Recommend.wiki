@@ -1,4 +1,5 @@
 ###user_input
+```sql
 0,1,2,1400000000,Toy Story (1995)
 0,780,3,1400000000,Independence Day (a.k.a. ID4) (1996)
 0,590,3.5,1400000000,Dances with Wolves (1990)
@@ -10,9 +11,11 @@
 0,597,2,1400000000,Pretty Woman (1990)
 0,1580,5,1400000000,Men in Black (1997)
 0,231,4.5,1400000000,Dumb & Dumber (1994)
+```
 
 
 ###Movies recommended for you:
+```sql
  1: Snug as a Bug (U Pana Boga za piecem) (1998)
  2: Daniel (1983)
  3: "Scarlet Pimpernel
@@ -63,3 +66,4 @@
 48: No Good Deed (2014)
 49: Eddie Izzard: Force Majeure Live (2013)
 50: "Eye 2
+```
