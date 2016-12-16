@@ -19,7 +19,7 @@ create table personality as select union(genres) as p,uid from (select genres,ui
 select p as personality, sum(id) as population from personality group by p limit 20
 ```
 
-[src](https://github.com/micklinISgood/Movie-Scene-Recommend/blob/master/movie_data/personality.py#L9-L32)
+[src](https://github.com/micklinISgood/Movie-Scene-Recommend/blob/master/movie_data/top20personality.py)
 
 ### Result
 ```sql
