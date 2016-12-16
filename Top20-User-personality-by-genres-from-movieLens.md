@@ -14,7 +14,7 @@ create table personality as select union(genres) as p,uid from (select genres,ui
 
 [src](https://github.com/micklinISgood/Movie-Scene-Recommend/blob/master/movie_data/personality.py#L9-L32)
 
-### Group the most common personality
+### Group the Top20 common personality
 ```sql
 select p as personality, sum(id) as population from personality group by p order by sum(id) desc limit 20
 ```
