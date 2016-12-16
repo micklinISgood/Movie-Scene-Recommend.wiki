@@ -83,3 +83,66 @@ population: 849
 personality: Action|Adventure|Animation|Children|Comedy|Crime|Drama|Fantasy|Horror|IMAX|Mystery|Romance|Sci-Fi|Thriller|War|Western 
 population: 849
 ```
+### Applied genre filter
+```sql
+personality: Action|Adventure|Comedy|Crime|Drama|Romance|Thriller 
+population: 17671
+
+personality: Action|Adventure|Comedy|Crime|Drama|Sci-Fi|Thriller 
+population: 14070
+
+personality: Action|Adventure|Comedy|Drama|Romance|Sci-Fi|Thriller 
+population: 6953
+
+personality: Action|Comedy|Crime|Drama|Mystery|Romance|Thriller 
+population: 3259
+
+personality: Comedy|Drama|Romance 
+population: 2828
+
+personality: Action|Adventure|Comedy|Drama|Fantasy|Sci-Fi|Thriller 
+population: 2224
+
+personality: Drama 
+population: 2192
+
+personality: Action|Adventure|Children|Comedy|Drama|Romance|Thriller 
+population: 1859
+
+personality: Action|Comedy|Crime|Drama|Romance|Sci-Fi|Thriller 
+population: 1837
+
+personality: Comedy|Drama 
+population: 1730
+
+personality: Action|Adventure|Comedy|Crime|Drama|Mystery|Thriller 
+population: 1706
+
+personality: Action|Adventure|Comedy|Drama|Fantasy|Romance|Thriller 
+population: 1443
+
+personality: Comedy|Crime|Drama|Romance|Thriller 
+population: 1422
+
+personality: Action|Adventure|Comedy|Crime|Drama|Thriller 
+population: 1352
+
+personality: Action|Adventure|Comedy|Drama|Horror|Sci-Fi|Thriller 
+population: 1292
+
+personality: Action|Comedy|Crime|Drama|Romance|Thriller|War 
+population: 1228
+
+personality: Action|Adventure|Comedy|Crime|Drama|Fantasy|Thriller 
+population: 1213
+
+personality: Adventure|Comedy|Crime|Drama|Mystery|Romance|Thriller 
+population: 1149
+
+personality: Action|Comedy|Crime|Drama|Romance|Thriller 
+population: 1127
+
+personality: Action|Adventure|Comedy|Drama|Romance|Thriller 
+population: 1062
+
+```
