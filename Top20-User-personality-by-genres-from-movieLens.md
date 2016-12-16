@@ -83,7 +83,7 @@ population: 849
 personality: Action|Adventure|Animation|Children|Comedy|Crime|Drama|Fantasy|Horror|IMAX|Mystery|Romance|Sci-Fi|Thriller|War|Western 
 population: 849
 ```
-### Applied genre filter, picked top 7 favorite genre for each user
+### Applied genre filter, picked top 7 favorite genres for each user
 ```sql
 personality: Action|Adventure|Comedy|Crime|Drama|Romance|Thriller 
 population: 17671
