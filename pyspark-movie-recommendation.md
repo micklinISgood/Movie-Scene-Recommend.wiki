@@ -56,3 +56,8 @@ http://35.166.137.8:5432/1/ratings/120
 http://35.166.137.8:5432/1/ratings/12
 [["Dracula: Dead and Loving It (1995)", 2.898861077397057, 3845]]
 ```
+
+join title
+```
+https://github.com/jadianes/spark-movie-lens/blob/master/engine.py#L47
+```
