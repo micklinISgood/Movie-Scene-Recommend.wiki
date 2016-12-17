@@ -39,3 +39,9 @@ Connect pyspark ,elastic search
 
 
 https://qbox.io/blog/elasticsearch-in-apache-spark-python
+
+
+```java
+s3://aws-logs-612129620405-us-east-1/ml-20/movies.csv
+s3://aws-logs-612129620405-us-east-1/ml-20/ratings.csv
+```
