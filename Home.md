@@ -9,6 +9,10 @@ vim ~/.aws/credentials
 ```java
  aws ec2 run-instances --profile movie --image-id ami-b73b63a0 --count 1 --instance-type t2.micro --key-name mickaws --security-group-ids sg-6c286611
 ```
+```java
+ssh -i movieaws.pem ec2-user@ec2-54-221-40-5.compute-1.amazonaws.com
+```
+
 
 ```java
 aws ec2 create-key-pair --profile movie --region us-east-1 --key-name mickaws --query 'KeyMaterial' --output text > movieaws.pem
