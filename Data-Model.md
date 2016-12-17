@@ -28,6 +28,19 @@ device-type, os-type
 	"remote_addr": "160.39.12.174"
 }
 ```
+
+
+### recommendation response
+```java
+{
+	"rec_list": [
+		["Quadrille (1938)", "Comedy|Romance"],
+		["Tall Man, The (2012)", "Crime|Drama|Mystery]"]
+	],
+	"uid": "cl3469@gmail.com"
+}
+```
+
 ###movie_meta
 ```java
 {
@@ -49,10 +62,6 @@ device-type, os-type
 ```
 keyword, themes, genres
 
-#### recommendation response
-```java
-
-```
 
 ####[movielens dataset](http://grouplens.org/datasets/movielens/20m/)
 
