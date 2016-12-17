@@ -53,5 +53,6 @@ s3://aws-logs-612129620405-us-east-1/ml-20/ratings.csv
 ```
 http://35.166.137.8:5432/1/ratings/120
 [["Race the Sun (1996)", 3.11048482742373, 147]]
+http://35.166.137.8:5432/1/ratings/12
 [["Dracula: Dead and Loving It (1995)", 2.898861077397057, 3845]]
 ```
