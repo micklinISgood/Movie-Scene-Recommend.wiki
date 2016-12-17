@@ -49,6 +49,11 @@ device-type, os-type
 ```
 keyword, themes, genres
 
+#### recommendation response
+```java
+
+```
+
 ####[movielens dataset](http://grouplens.org/datasets/movielens/20m/)
 
 ####[Tool](http://jsonlint.com/)
