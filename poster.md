@@ -2,16 +2,13 @@
 
 Clickable website link:
 
-
+## Abstract
 For recommendation part, we use the MovieLens dataset to build a movie recommender using collaborative filtering with Spark's Alternating Least Squares implementation. First we get and parse movies and ratings data into Spark RDDs. Then we build and use the recommender and persist it for later use in our on-line recommender system.
 
 
 
 ## architecture
-diagram:
 
-
-E-R diagram
 
 ## data
 Recommendation dataset: MovieLens 20M dataSet
@@ -23,6 +20,12 @@ Movie information is contained in the file movies.csv. Each line of this file af
 All ratings are contained in the file ratings.csv. Each line of this file after the header row represents one rating of one movie by one user, and has the following format:userId,movieId,rating,timestamp
 
 Permalink:http://grouplens.org/datasets/movielens/
+
+## collaborative filtering
+
+
+##
+
 
 ## cloud technologies
 back-end: EC2, SNS, EMR, Apache Spark, S3, flask, ElasticSearch
