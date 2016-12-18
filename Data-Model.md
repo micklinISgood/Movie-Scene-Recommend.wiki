@@ -35,7 +35,7 @@ device-type, os-type
 {
 	"rec_list": [
 		["Quadrille (1938)", "Comedy|Romance"],
-		["Tall Man, The (2012)", "Crime|Drama|Mystery]"]
+		["Tall Man, The (2012)", "Crime|Drama|Mystery"]
 	],
 	"uid": "cl3469@gmail.com"
 }
