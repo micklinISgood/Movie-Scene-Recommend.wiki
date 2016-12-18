@@ -15,10 +15,13 @@ E-R diagram
 
 ## data
 Recommendation dataset: MovieLens 20M dataSet
+
 Permalink:http://grouplens.org/datasets/movielens/
+
 meta-data: 
 
 
+
 ## cloud technologies
-back-end: EC2, SNS, EMR, Apache Spark, S3, flask
+back-end: EC2, SNS, EMR, Apache Spark, S3, flask, ElasticSearch
 front-end:
