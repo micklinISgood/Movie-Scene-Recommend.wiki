@@ -62,3 +62,9 @@ join title
 ```
 https://github.com/jadianes/spark-movie-lens/blob/master/engine.py#L47
 ```
+
+```java
+export SPARK_HOME=/usr/lib/spark
+export PYTHONPATH=$SPARK_HOME/python/lib/py4j-0.9-src.zip:$PYTHONPATH
+export PYTHONPATH=$SPARK_HOME/python:$SPARK_HOME/python/build:$PYTHONPATH
+```
