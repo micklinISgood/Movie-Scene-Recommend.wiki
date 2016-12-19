@@ -68,3 +68,7 @@ export SPARK_HOME=/usr/lib/spark
 export PYTHONPATH=$SPARK_HOME/python/lib/py4j-0.9-src.zip:$PYTHONPATH
 export PYTHONPATH=$SPARK_HOME/python:$SPARK_HOME/python/build:$PYTHONPATH
 ```
+
+```java
+09:48 still for all movie
+```
