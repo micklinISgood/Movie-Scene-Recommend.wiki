@@ -42,7 +42,16 @@ device-type, os-type
 ```
 
 ```java
-{"rec_list": [["Full Frontal (2002)", "Comedy|Drama|Romance"], ["Free Willy 3: The Rescue (1997)", "Adventure|Children|Drama"], ["Pok\u00e9mon: The First Movie (1998)", "Adventure|Animation|Children|Fantasy|Sci-Fi"], ["Enough (2002)", "Drama|Thriller"], ["Free Willy 2: The Adventure Home (1995)", "Adventure|Children|Drama"]], "uid": "mick2@gmail.com"}
+{
+     "uid": "mick@gmail.com",
+	"rec_list": [
+		["Full Frontal (2002)", "Comedy|Drama|Romance"],
+		["Free Willy 3: The Rescue (1997)", "Adventure|Children|Drama"],
+		["Pok\u00e9mon: The First Movie (1998)", "Adventure|Animation|Children|Fantasy|Sci-Fi"],
+		["Enough (2002)", "Drama|Thriller"],
+		["Free Willy 2: The Adventure Home (1995)", "Adventure|Children|Drama"]
+	]
+}
 ```
 
 ###movie_meta
