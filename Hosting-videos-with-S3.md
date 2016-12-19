@@ -1,5 +1,6 @@
 ### Upload Videos to S3 and Enable static website hosting
-![img](https://github.com/micklinISgood/Movie-Scene-Recommend/blob/master/front_end/host%20publicly.png)
+
+![img](https://github.com/micklinISgood/Movie-Scene-Recommend/blob/master/S3_hosting/host%20publicly.png)
 
 ### Add access permission to your bucket in properties tab
 #### Replace your bucket name "Resource": "arn:aws:s3:::<b>yourBucketName</b>/*"
@@ -19,8 +20,8 @@
 	]
 }
 ``` 
-![img](https://github.com/micklinISgood/Movie-Scene-Recommend/blob/master/front_end/edit_bucket_policy.png)
-![img](https://github.com/micklinISgood/Movie-Scene-Recommend/blob/master/front_end/set%20bucket%20privacy.png)
+![img](https://github.com/micklinISgood/Movie-Scene-Recommend/blob/master/S3_hosting/edit_bucket_policy.png)
+![img](https://github.com/micklinISgood/Movie-Scene-Recommend/blob/master/S3_hosting/set%20bucket%20privacy.png)
 
 ### modify test.html locally and upload to your S3 to get a test url
 ```java
