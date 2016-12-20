@@ -43,7 +43,7 @@ device-type, os-type
 
 ```java
 {
-        "uid": "mick@gmail.com",
+       "uid": "mick@gmail.com",
 	"rec_list": [
 		["Full Frontal (2002)", "Comedy|Drama|Romance"],
 		["Free Willy 3: The Rescue (1997)", "Adventure|Children|Drama"],
