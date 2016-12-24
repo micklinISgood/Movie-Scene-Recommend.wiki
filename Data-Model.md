@@ -22,10 +22,10 @@ device-type, os-type
 ```java
 {
 	"event": "rec_list",
-	"rec_list": ["AMjMFbhyhwY", "gJhQKXNsPnQ", "Ut9xi-ep2mg", "2h7f4lIf0VU", "lkN-A00WLYE"],
-	"epoch": 1481127677397,
-	"uid": "cl3469@columbia.edu",
-	"remote_addr": "160.39.12.174"
+	"rec_list": ["7", "128648", "99822", "84374", "113775"],
+	"epoch": 1482187923192,
+	"uid": "lol",
+	"remote_addr": "160.39.142.183"
 }
 ```
 
